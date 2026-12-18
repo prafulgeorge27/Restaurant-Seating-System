@@ -1,0 +1,5 @@
+id,name,phone,people,date,time,tables,status
+1,Lionel Messi,1010101010,4,2027-01-15,19:00,3,booked
+2,Cristiano Ronaldo,7777777777,6,2027-01-15,20:00,1,booked
+3,Neymar Jr,111111111,2,2027-01-16,18:30,6,cancelled
+4,Mesut Ozil,2323232323,8,2027-01-16,19:30,2;7,booked

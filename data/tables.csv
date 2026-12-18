@@ -1,0 +1,9 @@
+number,capacity,status,seats,combined_with
+1,6,ready,000000,
+2,6,ready,111111,6
+3,4,ready,1100,
+4,4,cleaning,0000,
+5,4,ready,0000,
+6,2,ready,10,2
+7,2,ready,00,
+8,2,ready,00,
